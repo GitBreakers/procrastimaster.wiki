@@ -1,4 +1,4 @@
-# Design Session
+# Design session
 
 This page is regarding the design session held on 26th of April 2017.
 The designs made in this session are photographed and uploaded below:
