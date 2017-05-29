@@ -13,4 +13,4 @@ For examples on the implementation of this style, see the [[Wireframes]] page.
 | Button hover | #755282 to #1c0038 (south gradient) | white |
 | Button pressed | #755282 to #1c0038 (north gradient) | white |
 | Disabled button | #ccc | black |
-| Input elements | #fffded | black |
+| Input elements | #fffded, border #999 | black |
