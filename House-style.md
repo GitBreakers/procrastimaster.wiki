@@ -12,5 +12,4 @@ For examples on the implementation of this style, see the [[Wireframes]] page.
 | Button | #a372b5 to #36006e (south) | white |
 | Button hover | #755282 to #1c0038 (south) | white |
 | Button pressed | #755282 to #1c0038 (north) | white |
-| Disabled button | #ccc | black |
 | Input elements | #fffded, border #999 | black |
