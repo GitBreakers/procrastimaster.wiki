@@ -13,3 +13,5 @@ For examples on the implementation of this style, see the [[Wireframes]] page.
 | Button hover | #755282 to #1c0038 (south) | white |
 | Button pressed | #755282 to #1c0038 (north) | white |
 | Input elements | #fffded, border #999 | black |
+|---|---|---|
+| Error Color | #AD0F0F | white |
